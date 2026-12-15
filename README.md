@@ -1,7 +1,7 @@
 # Widget Studio
 
 <p align="center">
-  <img src="docs/ic_launcher.png" width="128" height="128" alt="Widget Studio Wolf Launcher Icon" />
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="128" height="128" alt="Widget Studio Wolf Launcher Icon" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ Most widget packs force rigid colors, fixed layouts, or disconnected preview car
 ## 2. Approved Launcher Identity
 
 - **App Name:** `Widget Studio`
-- **Launcher Icon:** Adaptive & legacy multi-density Wolf emblem (`mdpi` through `xxxhdpi` + `mipmap-anydpi-v26` adaptive foreground/background/monochrome XMLs), sourced from the approved Wolf artwork (`docs/ic_launcher.png`).
+- **Launcher Icon:** Adaptive & legacy multi-density Wolf emblem (`mdpi` through `xxxhdpi` + `mipmap-anydpi-v26` adaptive foreground/background/monochrome XMLs) stored in [app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png](app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png).
 
 ---
 
@@ -129,7 +129,7 @@ M3WidgetStudio/
 │       │   └── res/                    # Wolf adaptive icons, localized strings (en, ar, es, fr), XML providers
 │       ├── test/                       # 15 JVM unit test suites (53 tests)
 │       └── androidTest/                # Compose instrumentation launch & navigation tests
-├── docs/                               # Architecture reports & Wolf launcher emblem PNGs
+├── docs/                               # Architecture, catalog, and development status documentation
 ├── gradle/libs.versions.toml
 ├── screenshots/                        # Capture checklist & future real-device captures
 ├── CHANGELOG.md

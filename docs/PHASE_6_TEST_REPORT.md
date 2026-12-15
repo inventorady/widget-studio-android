@@ -1,16 +1,16 @@
-# PHASE 6 TEST REPORT — Advanced Features & Complete Widget Experience
+# PHASE 6 TEST REPORT â€” Advanced Features & Complete Widget Experience
 
 ## 1. Execution & Build Summary
 Command executed after all Phase 6 code and test edits:
-`cmd /c "C:\Users\Admin\.gradle\wrapper\dists\gradle-8.14.3-all\10utluxaxniiv4wxiphsi49nj\gradle.bat -p C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
+`cmd /c "<local-sdk-path> -p <project-root> testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
 
 - **Build Result:** **BUILD SUCCESSFUL** in `2m 31s` (`87 actionable tasks: 25 executed, 62 up-to-date`)
-- **Debug APK:** `C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio\app\build\outputs\apk\debug\app-debug.apk` (`20,206,541` bytes)
-- **AndroidTest APK:** `C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk` (`962,051` bytes)
+- **Debug APK:** `app\build\outputs\apk\debug\app-debug.apk` (`20,206,541` bytes)
+- **AndroidTest APK:** `app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk` (`962,051` bytes)
 
 ---
 
-## 2. Automated JVM Unit Tests (`testDebugUnitTest` — 18 / 18 Passed, 0 Failed, 0 Skipped)
+## 2. Automated JVM Unit Tests (`testDebugUnitTest` â€” 18 / 18 Passed, 0 Failed, 0 Skipped)
 
 | Test Suite | Tests | Result | Verified Behavior |
 | :--- | :---: | :--- | :--- |
@@ -19,7 +19,7 @@ Command executed after all Phase 6 code and test edits:
 | `M3WidgetModelsAndBackupTest` | 4 / 4 | **Passed** (`0.042s`) | Category/palette enumeration, Room entity round-trip, JSON codec sanitization, Compass & Weather codes |
 | `M3WidgetCustomizationAndUiTest` | 3 / 3 | **Passed** (`0.159s`) | Per-widget `customizationSpec()` differentiation and navigation encoding |
 | `M3WidgetEngineAndPersistenceTest` | 2 / 2 | **Passed** (`0.069s`) | 4 Glance widget receivers and multi-instance independent snapshots |
-| `M3UtilsAndArchitectureTest` | 2 / 2 | **Passed** (`0.018s`) | Width breakpoints, HEX normalization, °C/°F formatting, opacity bounds |
+| `M3UtilsAndArchitectureTest` | 2 / 2 | **Passed** (`0.018s`) | Width breakpoints, HEX normalization, Â°C/Â°F formatting, opacity bounds |
 
 ---
 
@@ -30,7 +30,7 @@ Command executed after all Phase 6 code and test edits:
 ---
 
 ## 4. Physical Device & Live Launcher Status (Reported Honestly)
-- **`adb devices -l` Result:** Empty (`List of devices attached` — 0 connected devices, 0 running emulators).
+- **`adb devices -l` Result:** Empty (`List of devices attached` â€” 0 connected devices, 0 running emulators).
 - **Pending Live Runtime Checks (Motorola Moto G45 5G):**
   1. Home-screen click verification of `OpenCalendarAction`, `OpenUsageAccessAction`, and `RefreshAllAction` pills on Android 14/15 Moto Launcher.
   2. Live `ContactsContract` phone number pick + `ACTION_DIAL` flow via Android `<queries>`.

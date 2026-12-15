@@ -1,16 +1,16 @@
-# REGRESSION TEST REPORT — M3 Widget Studio (Phase 7)
+# REGRESSION TEST REPORT â€” M3 Widget Studio (Phase 7)
 
 ## 1. Execution & Build Summary
 Final Phase 7 Gradle verification command executed after all optimizations:
-`cmd /c "C:\Users\Admin\.gradle\wrapper\dists\gradle-8.14.3-all\10utluxaxniiv4wxiphsi49nj\gradle.bat -p C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
+`cmd /c "<local-sdk-path> -p <project-root> testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
 
 - **Result:** **BUILD SUCCESSFUL** in `2m 37s` (`87 actionable tasks: 27 executed, 60 up-to-date`)
-- **Debug APK:** `C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio\app\build\outputs\apk\debug\app-debug.apk` (`20,598,818` bytes)
-- **AndroidTest APK:** `C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk` (`962,051` bytes)
+- **Debug APK:** `app\build\outputs\apk\debug\app-debug.apk` (`20,598,818` bytes)
+- **AndroidTest APK:** `app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk` (`962,051` bytes)
 
 ---
 
-## 2. JVM Unit Test Results (`testDebugUnitTest` — 21 / 21 Passed, 0 Failed, 0 Skipped)
+## 2. JVM Unit Test Results (`testDebugUnitTest` â€” 21 / 21 Passed, 0 Failed, 0 Skipped)
 
 | Test Suite | Tests | Result | Time | Scope Covered |
 | :--- | :---: | :--- | :---: | :--- |
@@ -20,13 +20,13 @@ Final Phase 7 Gradle verification command executed after all optimizations:
 | `M3WidgetModelsAndBackupTest` | 4 / 4 | **Passed** | `0.046s` | Domain enums, Room entity round-trip, JSON codec sanitization, Compass & Weather codes |
 | `M3WidgetCustomizationAndUiTest` | 3 / 3 | **Passed** | `0.127s` | Per-widget `customizationSpec()` applicability differentiation & URL route encoding |
 | `M3WidgetEngineAndPersistenceTest` | 2 / 2 | **Passed** | `0.003s` | 4 Glance widgets and keyed multi-instance snapshots |
-| `M3UtilsAndArchitectureTest` | 2 / 2 | **Passed** | `0.020s` | Responsive grid columns, HEX normalization, °C/°F formatting, opacity bounds |
+| `M3UtilsAndArchitectureTest` | 2 / 2 | **Passed** | `0.020s` | Responsive grid columns, HEX normalization, Â°C/Â°F formatting, opacity bounds |
 
 ---
 
 ## 3. Android Lint Status (`lintDebug`)
 - **Result:** **0 errors**, **63 warnings** (`app/build/reports/lint-results-debug.html`, down from `67` warnings in Phase 6).
-- Remaining warnings: `UseKtx` (18), `UnusedAttribute` (17), `GradleDependency` (17), `NewerVersionAvailable` (4), `UnusedResources` (2 — `app_tagline`, `nav_studio` kept in localized `strings.xml` files), `OldTargetApi` (1), `AndroidGradlePluginVersion` (1), `ObsoleteSdkInt` (1 — `mipmap-anydpi-v26`), `Overdraw` (1 — `widget_initial_loading.xml` dark surface), `UseTomlInstead` (1).
+- Remaining warnings: `UseKtx` (18), `UnusedAttribute` (17), `GradleDependency` (17), `NewerVersionAvailable` (4), `UnusedResources` (2 â€” `app_tagline`, `nav_studio` kept in localized `strings.xml` files), `OldTargetApi` (1), `AndroidGradlePluginVersion` (1), `ObsoleteSdkInt` (1 â€” `mipmap-anydpi-v26`), `Overdraw` (1 â€” `widget_initial_loading.xml` dark surface), `UseTomlInstead` (1).
 
 ---
 

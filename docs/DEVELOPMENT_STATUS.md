@@ -1,6 +1,6 @@
-# DEVELOPMENT STATUS — Widget Studio
+# DEVELOPMENT STATUS â€” Widget Studio
 
-**Current Phase:** Phase 9E — Ultimate Google Search Bar Widget System (**Complete — Awaiting Real-Device Moto G45 5G Testing & Approval**)  
+**Current Phase:** Phase 9E â€” Ultimate Google Search Bar Widget System (**Complete â€” Awaiting Real-Device Moto G45 5G Testing & Approval**)  
 **Package / Application ID:** `com.m3widgetstudio.app` | **App Name:** `Widget Studio`  
 **Version:** `1.0.0` (`versionCode = 1`)  
 **SDK Configuration:** `minSdk = 26`, `compileSdk = 35`, `targetSdk = 35`
@@ -10,7 +10,7 @@
 ## 1. Phase Completion Matrix
 | Phase | Scope | Status | Verification Summary |
 | :--- | :--- | :--- | :--- |
-| **Phases 1–9** | Core M3 Material You Catalog (`25` categories, `4` Glance receivers, `16` controls, Room + DataStore, Open-Meteo, Privacy/Feedback) | **Complete** | 28/28 unit tests passing, 0 Lint errors |
+| **Phases 1â€“9** | Core M3 Material You Catalog (`25` categories, `4` Glance receivers, `16` controls, Room + DataStore, Open-Meteo, Privacy/Feedback) | **Complete** | 28/28 unit tests passing, 0 Lint errors |
 | **Phase 9A** | Interactive Folder Widget System (`M3FolderGlanceWidget`, `FolderOverlayActivity`, `FolderStudioScreen`, Room `v2`) | **Complete** | 31/31 unit tests passing, 0 Lint errors |
 | **Phase 9B** | Full M3 tonal token hierarchy, `ADAPTIVE_ROUTINE`, `SMART_STACK`, `NETWORK_DASHBOARD`, `HABIT_NOTE` (`Room v3`) | **Complete** | 36/36 unit tests passing, 0 Lint errors |
 | **Phase 9C** | `34` categories (`TODO_LIST`, `WATER_TRACKER`, `BLUETOOTH_BATTERY`, `FOCUS_TIMER`, `COUNTDOWN`), Hourly + US AQI, **Template Gallery**, **Troubleshooting Wizard**, `Room v4` | **Complete** | 42/42 unit tests passing, 0 Lint errors |
@@ -24,7 +24,7 @@
 
 ## 2. Actual Validation Results Observed
 Executed command:
-`cmd /c "C:\Users\Admin\.gradle\wrapper\dists\gradle-8.14.3-all\10utluxaxniiv4wxiphsi49nj\gradle.bat -p C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
+`cmd /c "<local-sdk-path> -p <project-root> testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest --offline"`
 
 | Check | Status | Exact Result |
 | :--- | :--- | :--- |

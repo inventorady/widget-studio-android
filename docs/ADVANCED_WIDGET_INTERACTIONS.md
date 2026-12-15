@@ -1,6 +1,6 @@
-# ADVANCED WIDGET INTERACTIONS — M3 Widget Studio (Phase 6)
+# ADVANCED WIDGET INTERACTIONS â€” M3 Widget Studio (Phase 6)
 
-This document catalogs every real `ActionCallback` and Activity/System intent wired to the home-screen Jetpack Glance widgets in [`WidgetActions.kt`](file:///C:/Users/Admin/.gemini/antigravity/scratch/M3WidgetStudio/app/src/main/java/com/m3widgetstudio/app/widget/WidgetActions.kt) and [`M3GlanceWidget.kt`](file:///C:/Users/Admin/.gemini/antigravity/scratch/M3WidgetStudio/app/src/main/java/com/m3widgetstudio/app/widget/M3GlanceWidget.kt).
+This document catalogs every real `ActionCallback` and Activity/System intent wired to the home-screen Jetpack Glance widgets in [`WidgetActions.kt`](../app/src/main/java/com/m3widgetstudio/app/widget/WidgetActions.kt) and [`M3GlanceWidget.kt`](../app/src/main/java/com/m3widgetstudio/app/widget/M3GlanceWidget.kt).
 
 ---
 
@@ -17,11 +17,11 @@ This document catalogs every real `ActionCallback` and Activity/System intent wi
 | `ContactShortcutAction` | `GlanceContact` | Opens `ACTION_DIAL` (`tel:`) or contact card for the resolved `ContactsContract` contact | Upgraded with phone-number query in Phase 6 |
 | `NextQuoteAction` | `GlanceQuotes` | Cycles DataStore quote/fact index and refreshes widget text immediately | Implemented & tested in JVM suites |
 | `TicTacToeMoveAction` | `GlanceTicTacToe` | Advances interactive X/O turn state in DataStore via `QuotesAndGameEngine.makeMove` and detects win/draw | Implemented & unit-tested |
-| `TicTacToeResetAction` | `GlanceTicTacToe` | Resets the home-screen 3×3 board state cleanly | Implemented & tested in JVM suites |
+| `TicTacToeResetAction` | `GlanceTicTacToe` | Resets the home-screen 3Ã—3 board state cleanly | Implemented & tested in JVM suites |
 | `RefreshCompassWidgetAction` | `GlanceCompass` | Samples magnetometer/accelerometer azimuth and updates circular compass dial bitmap | Implemented & tested in JVM suites |
 
 ---
 
 ## 2. Package Visibility & Security Hygiene
-- `AndroidManifest.xml` `<queries>` explicitly whitelists `https` `ACTION_VIEW`, `tel` `ACTION_DIAL`, and `ACTION_MAIN` / `CATEGORY_APP_CALENDAR` so Android 11–15 launchers resolve external intents cleanly without requesting excessive permissions.
+- `AndroidManifest.xml` `<queries>` explicitly whitelists `https` `ACTION_VIEW`, `tel` `ACTION_DIAL`, and `ACTION_MAIN` / `CATEGORY_APP_CALENDAR` so Android 11â€“15 launchers resolve external intents cleanly without requesting excessive permissions.
 - Every action respects Android runtime permission boundaries (e.g., `UsageStats`, `READ_CALENDAR`, `ACTIVITY_RECOGNITION`, optional Location) and offers direct in-widget recovery affordances instead of fake data.

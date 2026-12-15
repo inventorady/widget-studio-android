@@ -1,6 +1,6 @@
-# FOLDER ANIMATION REPORT — M3 Widget Studio (Phase 9A)
+# FOLDER ANIMATION REPORT â€” M3 Widget Studio (Phase 9A)
 
-Details the actual Compose animation pipeline implemented inside [`FolderOverlayActivity.kt`](file:///C:/Users/Admin/.gemini/antigravity/scratch/M3WidgetStudio/app/src/main/java/com/m3widgetstudio/app/widget/FolderOverlayActivity.kt) when tapping a home-screen Folder widget.
+Details the actual Compose animation pipeline implemented inside [`FolderOverlayActivity.kt`](../app/src/main/java/com/m3widgetstudio/app/widget/FolderOverlayActivity.kt) when tapping a home-screen Folder widget.
 
 ---
 

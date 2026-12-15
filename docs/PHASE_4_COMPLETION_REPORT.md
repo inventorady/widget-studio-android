@@ -1,7 +1,7 @@
-# PHASE 4 COMPLETION REPORT — Actual Android Widget Engine & Home Screen Integration
+# PHASE 4 COMPLETION REPORT â€” Actual Android Widget Engine & Home Screen Integration
 
 **Project:** M3 Widget Studio (`com.m3widgetstudio.app`)  
-**Phase Status:** **Complete (Compiled, Unit-Tested, APK Built — Awaiting Real Device Testing & User Approval)**
+**Phase Status:** **Complete (Compiled, Unit-Tested, APK Built â€” Awaiting Real Device Testing & User Approval)**
 
 ---
 
@@ -13,12 +13,12 @@
    - `GlanceDatePill`, `GlanceCalendarAgenda`, `GlanceBattery`, `GlanceSystemTelemetry`, `GlanceScreenTime`, `GlanceSearchBar`, `GlanceMusic`, `GlanceQuickToggles`, `GlanceContact`, `GlancePedometer`, `GlanceCompass`, `GlanceLocation`, `GlanceQuotes`: All now honor per-instance typography scales/weights/families, alignment, and compact layout rules cleanly.
    - `GlanceContact`: Falls back to Studio Contact Picker (`openIntent`) instead of invoking an inert contact action when unconfigured.
 2. **Independent Multi-Instance Weather (`StudioPreferences.kt`, `WidgetActions.kt`, `M3StudioViewModel.kt`):**
-   - Added keyed JSON weather cache (`W_KEYED_MAP`, bounded to 12 entries) via `cachedWeatherForFlow(city, useGps)` so placing multiple Weather widgets for different cities keeps their temperatures/units (`°C` vs `°F`) independent.
+   - Added keyed JSON weather cache (`W_KEYED_MAP`, bounded to 12 entries) via `cachedWeatherForFlow(city, useGps)` so placing multiple Weather widgets for different cities keeps their temperatures/units (`Â°C` vs `Â°F`) independent.
    - Upgraded `WeatherRefreshAction` to resolve live `WidgetConfig` via `WidgetAppId`.
 3. **Reconfiguration & Device Reboot Persistence (`WidgetConfigureActivity.kt`, `WidgetReceivers.kt`, `AndroidManifest.xml`):**
    - Added `Currently assigned` banner + `Open Full Customization Studio` button inside `WidgetConfigureActivity`.
    - Added `RECEIVE_BOOT_COMPLETED` + `BOOT_COMPLETED` handling in `M3SystemEventReceiver` so `WidgetRefreshWorker` reschedules and all widgets refresh immediately after reboot.
-4. **Tests Added:** [M3WidgetEngineAndPersistenceTest.kt](file:///C:/Users/Admin/.gemini/antigravity/scratch/M3WidgetStudio/app/src/test/java/com/m3widgetstudio/app/M3WidgetEngineAndPersistenceTest.kt).
+4. **Tests Added:** [M3WidgetEngineAndPersistenceTest.kt](../app/src/test/java/com/m3widgetstudio/app/M3WidgetEngineAndPersistenceTest.kt).
 
 ---
 
@@ -33,9 +33,9 @@
 
 ## 3. APK Build & Motorola Moto G45 5G Installation Guide
 - **Build Status:** **BUILD SUCCESSFUL** (`0` compilation errors, `0` lint errors).
-- **Exact Debug APK Path:** `C:\Users\Admin\.gemini\antigravity\scratch\M3WidgetStudio\app\build\outputs\apk\debug\app-debug.apk` (`20,145,783` bytes).
+- **Exact Debug APK Path:** `app\build\outputs\apk\debug\app-debug.apk` (`20,145,783` bytes).
 - **How to Install & Test on Motorola Moto G45 5G:**
   1. Copy `app-debug.apk` to your phone (USB file transfer, Google Drive, or ADB: `adb install -r app-debug.apk`).
   2. Open the APK from the Moto **Files** app and allow *Install unknown apps* if prompted.
   3. Open **M3 Widget Studio** -> pick any widget in **Gallery** -> customize colors/shape/font/options -> tap **Save** -> tap **Pin** (or long-press your Moto home screen -> **Widgets** -> drag **M3 Studio Compact / Wide / Large / Universal** onto the home screen and choose any saved design).
-  4. Verify interactive widgets (`↻` Weather, Search overlay + mic, Music transport buttons, Quick Toggles, Tic-Tac-Toe cells, Quote cycling, Compass tap refresh, resizing, multiple independent instances, and post-reboot persistence).
+  4. Verify interactive widgets (`â†»` Weather, Search overlay + mic, Music transport buttons, Quick Toggles, Tic-Tac-Toe cells, Quote cycling, Compass tap refresh, resizing, multiple independent instances, and post-reboot persistence).

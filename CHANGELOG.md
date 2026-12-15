@@ -20,7 +20,7 @@ All notable changes and development milestones for **Widget Studio** (`com.m3wid
   - Added `3D Analog Clock`, `Flip Clock`, `World Clock`, `Rotating Weather Dial`, `Minimal & Digital Compasses`, `Rotating Battery Dial`, `Flip Text Card`, and `App Shortcuts Deck` plus `WidgetCardFlipActivity`.
 - **Universal Design, Color & Animation Expansion:**
   - **14** distinct `WidgetDesignStyle` treatments, **14** curated palettes, **11** customizable color slots, saved `CustomColorTheme` multi-widget application, and **17** battery-aware animations in `M3AnimationEngine`.
-- **Ultimate Search Bar Studio (Phase 9E):**
+- **Search Bar Studio (Phase 9E):**
   - **20** structurally distinct Google-inspired Search Bar presets (`SearchDesignPreset`), custom shapes/radii/borders/shadows, **10** Search color palettes, **13** motion effects, **6** search engines, device-capability shortcut probing (`SearchCapabilityHelper`), opt-in clearable local search history, and upgraded `SearchOverlayActivity`.
 - **Verification & Quality:**
   - `53 / 53` JVM unit tests passing across `15` suites; `0` Android Lint errors; clean Debug and AndroidTest APK builds.
