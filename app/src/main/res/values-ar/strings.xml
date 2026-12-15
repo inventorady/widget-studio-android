@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Widget Studio</string>
+    <string name="app_tagline">أدوات Material You التعبيرية</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_gallery">المعرض</string>
+    <string name="nav_categories">الفئات</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_my_widgets">أدواتي</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_about">حول</string>
+
+    <string name="widget_compact_desc">M3 Widget Studio — أداة متكيفة مدمجة (2×2)</string>
+    <string name="widget_wide_desc">M3 Widget Studio — أداة عريضة (4×2) للساعة والطقس والموسيقى والبحث</string>
+    <string name="widget_dashboard_desc">M3 Widget Studio — أداة كبيرة (4×4) للتقويم والنظام والألعاب</string>
+    <string name="widget_universal_desc">M3 Widget Studio — أداة شاملة قابلة لتغيير الحجم</string>
+    <string name="widget_folder_desc">M3 Studio — مجلد تطبيقات Material You تفاعلي متحرك</string>
+    <string name="notification_listener_label">خدمة وسائط M3 Widget Studio</string>
+</resources>
